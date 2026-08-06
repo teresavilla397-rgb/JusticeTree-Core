@@ -26,12 +26,12 @@ This documentation is intended for attorneys, judges, paralegals, policymakers, 
 
 ## Documentation
 
-- [Scope and Limitations](SCOPE_AND_LIMITATIONS.md)
-- [Validation Before Execution Framework](VBE_FRAMEWORK.md)
-- [Origins of JusticeTree AI](ORIGINS.md)
-- [References](REFERENCES.md)
-- [Disclaimer](DISCLAIMER.md)
-- [JusticeTree AI White Paper](docs/JusticeTree_WhitePaper_COMPLETE_WITH_REFERENCES.pdf)
+- [Scope and Limitations](docs/governance/SCOPE_AND_LIMITATIONS.md)
+- [Validation Before Execution Framework](docs/governance/VBE_FRAMEWORK.md)
+- [Origins of JusticeTree AI](research/ORIGINS.md)
+- [References](research/REFERENCES.md)
+- [Disclaimer](docs/governance/DISCLAIMER.md)
+- [JusticeTree AI White Paper](docs/whitepaper/JusticeTree_WhitePaper_COMPLETE_WITH_REFERENCES.pdf)
 
 Teresa Racer Villa  
 Founder, JusticeTree AI  

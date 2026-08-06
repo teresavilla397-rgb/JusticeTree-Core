@@ -1,3 +1,3 @@
 # Governance
 
-Repository governance policies, processes, and decision records belong in this directory.
+This directory contains the Validation Before Execution governance methodology, its scope and limitations, and related accountability and disclaimer materials.

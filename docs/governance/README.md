@@ -1,3 +1,3 @@
 # Governance Documentation
 
-This directory contains public governance framework documentation and limitations.
+Canonical governance materials are organized in the top-level [governance directory](../../governance/README.md).

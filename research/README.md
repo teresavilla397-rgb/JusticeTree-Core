@@ -1,3 +1,3 @@
 # Research
 
-Research, source context, origins, and references supporting JusticeTree Core belong in this directory.
+This directory contains the JusticeTree AI white paper, origins and background essays, source context, and supporting references.

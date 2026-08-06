@@ -1,3 +1,3 @@
 # White Paper
 
-This directory contains the JusticeTree AI white paper and related materials.
+The authoritative JusticeTree AI white paper is stored in the top-level [research directory](../../research/JusticeTree_WhitePaper_COMPLETE_WITH_REFERENCES.pdf).
